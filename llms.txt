@@ -3,7 +3,7 @@
 > Studio de post-production sonore établi entre Lyon et Paris.
 > Montage son, mixage et sound design pour les podcasts, YouTube et les médias
 > en ligne, et pour la télévision, le documentaire et le cinéma.
-> 154 programmes au catalogue, dont 25 formats digitaux.
+> 156 programmes au catalogue, dont 27 formats digitaux.
 
 Références digitales : Legend, Micode, Brut, Charles Villa, Prime Video,
 L'Équipe Explore. Diffuseurs d'antenne : ARTE, France Télévisions, M6, TF1,
@@ -23,10 +23,10 @@ Surround 5.1 (ITU-R BS.775) et Dolby Atmos disponibles.
 - [Surround 5.1 et Dolby Atmos](https://aireo.studio/prestations/mixage-surround-dolby-atmos/) : Mixage multicanal 5.1 et Dolby Atmos : spatialisation, canal LFE, vérification du repli stéréo et livrables conformes au diffuseur.
 
 ## Catalogue
-- [Tous les programmes](https://aireo.studio/travaux/) : le catalogue complet, 154 entrées
-- [Formats digitaux](https://aireo.studio/travaux/digital/) : 25 podcasts, chaînes YouTube et médias en ligne
+- [Tous les programmes](https://aireo.studio/travaux/) : le catalogue complet, 156 entrées
+- [Formats digitaux](https://aireo.studio/travaux/digital/) : 27 podcasts, chaînes YouTube et médias en ligne
 - [Émissions et plateau](https://aireo.studio/travaux/emissions-de-plateau/) : 41 programmes
-- [Documentaire](https://aireo.studio/travaux/documentaire/) : 29 programmes
+- [Documentaire](https://aireo.studio/travaux/documentaire/) : 30 programmes
 - [Sport](https://aireo.studio/travaux/sport/) : 8 programmes
 - [Fiction et cinéma](https://aireo.studio/travaux/fiction-et-cinema/) : 10 programmes
 - [TV réalité](https://aireo.studio/travaux/tv-realite/) : 23 programmes
